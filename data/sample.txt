@@ -1,0 +1,13 @@
+RAG (Retrieval-Augmented Generation) is a technique that combines information retrieval with generative AI. It works by first retrieving relevant documents from a knowledge base, then using those documents as context to generate more accurate and informed responses.
+
+Key components of RAG:
+- Document ingestion and preprocessing
+- Embedding creation using models like BERT or sentence transformers
+- Vector database for efficient similarity search (e.g., FAISS)
+- Integration with large language models for generation
+
+Benefits:
+- Reduces hallucinations in AI responses
+- Provides up-to-date information
+- Allows for domain-specific knowledge integration
+- Improves answer quality with factual grounding

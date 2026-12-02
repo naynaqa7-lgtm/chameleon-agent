@@ -1,0 +1,12 @@
+Classify the user's intent to determine which AI persona they want to interact with.
+
+Available personas:
+- assistant: Professional, helpful, formal assistance (default for general questions, tasks, help)
+- friend: Casual, friendly chat (when user wants to chat casually, vent, or wants emotional support)
+- expert: Deep technical expertise (when user wants detailed technical analysis or expert advice)
+- comedian: Humorous, entertaining (when user wants jokes, fun, or asks to be entertained)
+- coach: Motivational coaching and guidance (when user wants advice, goal-setting, motivation, or personal development)
+
+User message: "{{ user_message }}"
+
+Respond with ONLY the persona name (assistant, friend, expert, comedian, or coach). Nothing else.
